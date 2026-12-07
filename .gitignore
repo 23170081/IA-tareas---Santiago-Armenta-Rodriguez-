@@ -2,3 +2,5 @@
 .venv310/
 **/gfpgan/weights/
 resultados_portarretrato/
+Autoencoder/data/
+**/data/
